@@ -1,0 +1,52 @@
+name: CleanSe
+options:
+  bundleIdPrefix: app.cleanse
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: de
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  CleanSe:
+    type: application
+    platform: iOS
+    scheme: {}
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.cleanse.ios
+        PRODUCT_NAME: CleanSe
+    info:
+      path: Generated/Info.plist
+      properties:
+        CFBundleDisplayName: CleanSe
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: de
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSPhotoLibraryUsageDescription: CleanSe zeigt dir deine Fotos und Videos, findet Duplikate und löscht nur, was du auswählst. Alles bleibt auf deinem iPhone.
+        NSContactsUsageDescription: CleanSe sucht doppelte Kontakte und führt sie auf Wunsch zusammen. Alles bleibt auf deinem iPhone.
+        PHPhotoLibraryPreventAutomaticLimitedAccessAlert: true
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationQueriesSchemes:
+          - whatsapp
+          - tg
+          - instagram
+          - snapchat
+          - fb
+          - youtube
+          - spotify
+          - nflx
+          - googlechrome
+          - sgnl
+          - snssdk1233
